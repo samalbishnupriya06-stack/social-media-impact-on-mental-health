@@ -65,6 +65,10 @@ print(df["gender"].value_counts())
 print("Gender percentages:")
 print(df["gender"].value_counts(normalize=True) * 100)
 
+import os
+
+os.makedirs("output", exist_ok=True)
+
 insights = {
     "correlation_hours_anxiety": df["daily_social_media_hours"].corr(df["anxiety_level"]),
     "avg_hours_social_media": df["daily_social_media_hours"].mean(),
@@ -74,4 +78,5 @@ insights = {
 with open("output/key_statistics.txt", "w") as f:
     for key, value in insights.items():
         f.write(f"{key}: {value}\n")
+        
 df.to_csv("output/phase4_analysis_cleaned.csv", index=False)
