@@ -20,6 +20,7 @@ The main objective of this project is to identify patterns and possible relation
 
 The dataset contains survey responses related to social media usage and mental health. It includes both numerical and categorical variables such as hours spent on social media, anxiety score, age, gender, and platform type.
 
+The dataset that i've used is from Kaggle's dataset. The link of the dataset is :- https://www.kaggle.com/datasets/sunil123kumar/social-media-impact-on-mental-health?select=Teen_Mental_Health_Dataset.csv
 ## Methodology
 
 The project was completed in the following steps:
@@ -83,3 +84,6 @@ social-media-effect-on-mental-health/
 ## Conclusion
 
 This project provides a clear exploratory analysis of social media usage and mental health. It is a data analytics project focused on identifying trends, relationships, and meaningful patterns in survey data.
+
+## Feedback & Contributions
+This is a learning project and I'd love feedback! Feel free to open an [Issue](../../issues) for suggestions, bugs, or improvement ideas, or submit a Pull Request directly.
