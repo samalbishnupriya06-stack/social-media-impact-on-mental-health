@@ -1,0 +1,3 @@
+correlation_hours_anxiety: 0.027834756255640566
+avg_hours_social_media: 4.536666666666667
+avg_anxiety_level: 5.636666666666667
