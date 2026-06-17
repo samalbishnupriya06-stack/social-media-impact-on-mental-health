@@ -1,7 +1,25 @@
-# Actions to perform:
-# 1. Import all functions from data_cleaning.py, analysis.py, visualization.py
-# 2. Run cleaning: cleaned_df = clean_data('data/mental_health_survey.csv')
-# 3. Run analysis: results = analyze_data(cleaned_df)
-# 4. Run visualization: create_visualizations(cleaned_df)
-# 5. Print final insights
+from data_cleaning import clean_data
+from analysis import analyze_data
+from visualization import create_visualizations
+
+
+def main():
+    cleaned_df = clean_data(
+        input_path="data/Teen_Mental_Health_Dataset.csv",
+        output_path="data/cleaned_data.csv",
+    )
+    insights = analyze_data(cleaned_df, output_dir="output")
+    create_visualizations(cleaned_df, output_dir="output")
+
+    print("Pipeline complete.")
+    print("Saved cleaned data to data/cleaned_data.csv")
+    print("Saved key statistics to output/key_statistics.txt")
+    print("Saved visualizations to output/charts/")
+    print("Insights:")
+    for key, value in insights.items():
+        print(f"- {key}: {value}")
+
+
+if __name__ == "__main__":
+    main()
 
