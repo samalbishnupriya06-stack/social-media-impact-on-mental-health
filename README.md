@@ -83,3 +83,6 @@ social-media-effect-on-mental-health/
 ## Conclusion
 
 This project provides a clear exploratory analysis of social media usage and mental health. It is a data analytics project focused on identifying trends, relationships, and meaningful patterns in survey data.
+
+## Feedback & Contributions
+This is a learning project and I'd love feedback! Feel free to open an [Issue](../../issues) for suggestions, bugs, or improvement ideas, or submit a Pull Request directly.
